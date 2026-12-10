@@ -1,0 +1,409 @@
+{
+  "conceptMap": {
+    "id": "ROOT",
+    "title": "DataOps en ingeniería de datos",
+    "edgeLabel": "",
+    "bullets": [
+      "Hace sostenibles los procesos de datos",
+      "Une desarrollo, operación y análisis"
+    ],
+    "children": [
+      {
+        "id": "C1",
+        "title": "Ciclo de trabajo",
+        "edgeLabel": "organiza",
+        "bullets": [
+          "Parte de la exploración y preparación",
+          "Lleva los modelos a producción"
+        ],
+        "children": [
+          {
+            "id": "C1_1",
+            "title": "Ciencia de datos",
+            "edgeLabel": "comienza con",
+            "bullets": [
+              "Entiende el negocio y los datos",
+              "Prepara y limpia la información",
+              "Crea modelos en etapa de prueba"
+            ],
+            "children": []
+          },
+          {
+            "id": "C1_2",
+            "title": "Ingeniería de datos",
+            "edgeLabel": "permite escalar",
+            "bullets": [
+              "Adapta soluciones para producción",
+              "Busca código confiable y mantenible",
+              "Prepara la infraestructura necesaria"
+            ],
+            "children": [
+              {
+                "id": "C1_2_1",
+                "title": "Adaptación del código",
+                "edgeLabel": "puede requerir",
+                "bullets": [
+                  "Cambiar de lenguaje o tecnología",
+                  "Acercar el código a la máquina"
+                ],
+                "children": []
+              },
+              {
+                "id": "C1_2_2",
+                "title": "Validación en producción",
+                "edgeLabel": "comprueba",
+                "bullets": [
+                  "Que el modelo funcione correctamente",
+                  "Que cumpla el objetivo esperado"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "C1_3",
+            "title": "Operación continua",
+            "edgeLabel": "incluye",
+            "bullets": [
+              "Programar tareas y procesos",
+              "Monitorear el rendimiento y el valor",
+              "Mantener los modelos disponibles"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "C2",
+        "title": "Filosofías que lo sustentan",
+        "edgeLabel": "se apoya en",
+        "bullets": [
+          "Agile",
+          "Lean",
+          "DevOps"
+        ],
+        "children": [
+          {
+            "id": "C2_1",
+            "title": "Agile",
+            "edgeLabel": "promueve",
+            "bullets": [
+              "Entregas pequeñas y frecuentes",
+              "Valor continuo para el usuario",
+              "Aprendizaje mediante pruebas"
+            ],
+            "children": [
+              {
+                "id": "C2_1_1",
+                "title": "Contraste con cascada",
+                "edgeLabel": "evita",
+                "bullets": [
+                  "Planear todo antes de validar",
+                  "Esperar hasta el entregable final"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "C2_2",
+            "title": "Lean",
+            "edgeLabel": "se enfoca en",
+            "bullets": [
+              "Reducir desperdicios",
+              "Priorizar actividades que generan valor",
+              "Mejorar los procesos continuamente"
+            ],
+            "children": [
+              {
+                "id": "C2_2_1",
+                "title": "Flujo eficiente",
+                "edgeLabel": "busca",
+                "bullets": [
+                  "Mapear procesos",
+                  "Eliminar pasos que no aportan valor",
+                  "Reducir riesgos y residuos"
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "C2_3",
+            "title": "DevOps",
+            "edgeLabel": "acompaña",
+            "bullets": [
+              "Desarrollo y operación del código",
+              "Versiones estables",
+              "Puesta en producción",
+              "Monitoreo de soluciones"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "C3",
+        "title": "Trabajo con grandes datos",
+        "edgeLabel": "añade capacidades para",
+        "bullets": [
+          "Gestionar datos a escala",
+          "Equilibrar velocidad, disponibilidad y costo"
+        ],
+        "children": [
+          {
+            "id": "C3_1",
+            "title": "Captura y almacenamiento",
+            "edgeLabel": "abarca",
+            "bullets": [
+              "Capturar información",
+              "Guardar datos en el lugar adecuado",
+              "Ajustar velocidad y costo"
+            ],
+            "children": []
+          },
+          {
+            "id": "C3_2",
+            "title": "Integración",
+            "edgeLabel": "conecta",
+            "bullets": [
+              "Combinar datos y procesos",
+              "Entregar información cuando se necesita"
+            ],
+            "children": []
+          },
+          {
+            "id": "C3_3",
+            "title": "Gobernanza",
+            "edgeLabel": "controla",
+            "bullets": [
+              "Quién consume los datos",
+              "Cómo se usan y se administran"
+            ],
+            "children": []
+          },
+          {
+            "id": "C3_4",
+            "title": "Analítica",
+            "edgeLabel": "transforma",
+            "bullets": [
+              "Datos en conocimiento",
+              "Información en apoyo para decisiones"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "C4",
+        "title": "Equipo colaborativo",
+        "edgeLabel": "requiere",
+        "bullets": [
+          "No existe un perfil que domine todo",
+          "Las especialidades se complementan"
+        ],
+        "children": [
+          {
+            "id": "C4_1",
+            "title": "Ingeniero de datos",
+            "edgeLabel": "aporta",
+            "bullets": [
+              "Construcción y mantenimiento de procesos",
+              "Escalabilidad de soluciones"
+            ],
+            "children": []
+          },
+          {
+            "id": "C4_2",
+            "title": "DevOps",
+            "edgeLabel": "aporta",
+            "bullets": [
+              "Despliegue y operación",
+              "Automatización y monitoreo"
+            ],
+            "children": []
+          },
+          {
+            "id": "C4_3",
+            "title": "Científico de datos",
+            "edgeLabel": "aporta",
+            "bullets": [
+              "Exploración de datos",
+              "Modelos y análisis"
+            ],
+            "children": []
+          },
+          {
+            "id": "C4_4",
+            "title": "Especialista en gobernanza",
+            "edgeLabel": "aporta",
+            "bullets": [
+              "Reglas de uso y acceso",
+              "Gestión responsable de los datos"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "C5",
+        "title": "Reconocer el camino propio",
+        "edgeLabel": "ayuda a definir",
+        "bullets": [
+          "Identificar habilidades actuales",
+          "Detectar fortalezas y brechas",
+          "Elegir qué aprender después"
+        ],
+        "children": [
+          {
+            "id": "C5_1",
+            "title": "Perfiles de partida",
+            "edgeLabel": "pueden venir de",
+            "bullets": [
+              "Desarrollo de software",
+              "Bases de datos",
+              "Análisis de datos",
+              "Infraestructura o tecnología"
+            ],
+            "children": []
+          },
+          {
+            "id": "C5_2",
+            "title": "Plan de aprendizaje",
+            "edgeLabel": "se construye al",
+            "bullets": [
+              "Evaluar conocimientos",
+              "Priorizar habilidades por fortalecer",
+              "Avanzar paso a paso"
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "mindMap": {
+    "name": "DataOps e ingeniería de datos",
+    "color": "#38bdf8",
+    "children": [
+      {
+        "name": "Ciclo de trabajo",
+        "color": "#38bdf8",
+        "children": [
+          {
+            "name": "Ciencia de datos: explora, prepara y limpia",
+            "children": []
+          },
+          {
+            "name": "Ingeniería de datos: lleva soluciones a producción",
+            "children": []
+          },
+          {
+            "name": "Operación: programa, monitorea y mantiene",
+            "children": []
+          },
+          {
+            "name": "Producción: confiable, escalable y mantenible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Tres filosofías",
+        "color": "#a78bfa",
+        "children": [
+          {
+            "name": "Agile: entregas pequeñas y valor continuo",
+            "children": []
+          },
+          {
+            "name": "Lean: menos desperdicio y mejora continua",
+            "children": []
+          },
+          {
+            "name": "DevOps: desarrollo, despliegue y operación",
+            "children": []
+          },
+          {
+            "name": "Cascada: planificación extensa y entrega final",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Grandes datos",
+        "color": "#34d399",
+        "children": [
+          {
+            "name": "Captura de información",
+            "children": []
+          },
+          {
+            "name": "Almacenamiento según costo y velocidad",
+            "children": []
+          },
+          {
+            "name": "Integración y disponibilidad",
+            "children": []
+          },
+          {
+            "name": "Gobernanza: acceso y uso",
+            "children": []
+          },
+          {
+            "name": "Analítica: datos que generan conocimiento",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Equipo DataOps",
+        "color": "#fbbf24",
+        "children": [
+          {
+            "name": "Ingeniería de datos",
+            "children": []
+          },
+          {
+            "name": "DevOps",
+            "children": []
+          },
+          {
+            "name": "Ciencia de datos",
+            "children": []
+          },
+          {
+            "name": "Gobernanza de datos",
+            "children": []
+          },
+          {
+            "name": "Colaboración entre especialidades",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Tu ruta de aprendizaje",
+        "color": "#fb7185",
+        "children": [
+          {
+            "name": "Reconoce lo que ya sabes",
+            "children": []
+          },
+          {
+            "name": "Identifica tus fortalezas",
+            "children": []
+          },
+          {
+            "name": "Encuentra tus brechas",
+            "children": []
+          },
+          {
+            "name": "Prioriza el siguiente paso",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

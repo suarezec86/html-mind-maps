@@ -1,0 +1,368 @@
+{
+  "conceptMap": {
+    "id": "ROOT",
+    "title": "Oportunidades laborales para Data Engineers",
+    "edgeLabel": "",
+    "bullets": [
+      "El sector y el tamaño de la empresa cambian los retos",
+      "La cultura también influye en el crecimiento profesional"
+    ],
+    "children": [
+      {
+        "id": "STARTUPS",
+        "title": "Startups",
+        "edgeLabel": "pueden ofrecer",
+        "bullets": [
+          "Crecimiento rápido",
+          "Responsabilidades variadas",
+          "Construcción de procesos desde cero"
+        ],
+        "children": [
+          {
+            "id": "STARTUP_GROWTH",
+            "title": "Crecimiento",
+            "edgeLabel": "pueden convertirse en",
+            "bullets": [
+              "Empresas de alto crecimiento",
+              "Unicornios: valoración de 1.000 millones USD o más"
+            ],
+            "children": []
+          },
+          {
+            "id": "STARTUP_EXAMPLES",
+            "title": "Ejemplos",
+            "edgeLabel": "como",
+            "bullets": [
+              "Rappi",
+              "Bitso"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "TECH_COMPANIES",
+        "title": "Empresas tecnológicas establecidas",
+        "edgeLabel": "se caracterizan por",
+        "bullets": [
+          "Equipos grandes y especializados",
+          "Responsabilidades más delimitadas",
+          "Retos de escala"
+        ],
+        "children": [
+          {
+            "id": "TECH_EXAMPLES",
+            "title": "Ejemplos",
+            "edgeLabel": "como",
+            "bullets": [
+              "Meta",
+              "Google",
+              "Uber"
+            ],
+            "children": []
+          },
+          {
+            "id": "SPECIALIZATION",
+            "title": "Especialización",
+            "edgeLabel": "permite",
+            "bullets": [
+              "Profundizar en un área técnica",
+              "Contribuir a plataformas con muchos usuarios"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "CORPORATIONS",
+        "title": "Corporaciones tradicionales",
+        "edgeLabel": "necesitan",
+        "bullets": [
+          "Modernizar procesos",
+          "Integrar ciencia de datos",
+          "Convertir datos operativos en información útil"
+        ],
+        "children": [
+          {
+            "id": "INDUSTRIES",
+            "title": "Sectores",
+            "edgeLabel": "incluyen",
+            "bullets": [
+              "Retail",
+              "Manufactura",
+              "Petróleo"
+            ],
+            "children": []
+          },
+          {
+            "id": "IOT",
+            "title": "IoT",
+            "edgeLabel": "permite",
+            "bullets": [
+              "Capturar datos desde sensores y dispositivos",
+              "Medir operaciones en tiempo real o casi real"
+            ],
+            "children": []
+          },
+          {
+            "id": "DATA_SCIENCE",
+            "title": "Ciencia de datos",
+            "edgeLabel": "requiere",
+            "bullets": [
+              "Datos preparados y confiables",
+              "Procesos analíticos operativos"
+            ],
+            "children": [
+              {
+                "id": "PRODUCTION",
+                "title": "Puesta en producción",
+                "edgeLabel": "incluye",
+                "bullets": [
+                  "Automatizar procesos",
+                  "Desplegar y monitorear modelos",
+                  "Prácticas relacionadas con MLOps"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ENGINEERING_CHALLENGES",
+        "title": "Retos del Data Engineer",
+        "edgeLabel": "en todos los entornos debe resolver",
+        "bullets": [
+          "Almacenamiento y consumo de datos",
+          "Procesamiento de grandes volúmenes",
+          "Escalabilidad y confiabilidad"
+        ],
+        "children": [
+          {
+            "id": "DATA_PIPELINES",
+            "title": "Pipelines de datos",
+            "edgeLabel": "organizan",
+            "bullets": [
+              "Ingesta",
+              "Transformación",
+              "Carga y disponibilidad"
+            ],
+            "children": []
+          },
+          {
+            "id": "DATA_PLATFORMS",
+            "title": "Plataformas de datos",
+            "edgeLabel": "pueden incluir",
+            "bullets": [
+              "Bases de datos",
+              "Data Lakes",
+              "Data Warehouses"
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "COMPANY_CHOICE",
+        "title": "Elección de empresa",
+        "edgeLabel": "debe considerar",
+        "bullets": [
+          "Requisitos técnicos",
+          "Cultura organizacional",
+          "Forma de trabajo y colaboración",
+          "Oportunidades de crecimiento"
+        ],
+        "children": [
+          {
+            "id": "TECH_REQUIREMENTS",
+            "title": "Requisitos técnicos",
+            "edgeLabel": "se investigan mediante",
+            "bullets": [
+              "Ofertas laborales",
+              "Herramientas y lenguajes",
+              "Conocimientos de arquitectura"
+            ],
+            "children": []
+          },
+          {
+            "id": "CULTURE",
+            "title": "Cultura organizacional",
+            "edgeLabel": "se evalúa observando",
+            "bullets": [
+              "Valores",
+              "Liderazgo",
+              "Autonomía",
+              "Trabajo en equipo"
+            ],
+            "children": []
+          },
+          {
+            "id": "CAREER_PLAN",
+            "title": "Plan de crecimiento",
+            "edgeLabel": "se construye con",
+            "bullets": [
+              "Identificar brechas",
+              "Priorizar aprendizajes",
+              "Elegir una empresa objetivo"
+            ],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "mindMap": {
+    "name": "Oportunidades para Data Engineers",
+    "color": "#38bdf8",
+    "children": [
+      {
+        "name": "Startups",
+        "color": "#22c55e",
+        "children": [
+          {
+            "name": "Crecimiento rápido",
+            "children": []
+          },
+          {
+            "name": "Varias responsabilidades",
+            "children": []
+          },
+          {
+            "name": "Construir desde cero",
+            "children": []
+          },
+          {
+            "name": "Rappi y Bitso",
+            "children": []
+          },
+          {
+            "name": "Posible unicornio",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Empresas tecnológicas",
+        "color": "#a78bfa",
+        "children": [
+          {
+            "name": "Meta, Google y Uber",
+            "children": []
+          },
+          {
+            "name": "Equipos especializados",
+            "children": []
+          },
+          {
+            "name": "Retos de escala",
+            "children": []
+          },
+          {
+            "name": "Mayor especialización",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Corporaciones",
+        "color": "#f59e0b",
+        "children": [
+          {
+            "name": "Retail y manufactura",
+            "children": []
+          },
+          {
+            "name": "Petróleo e industria",
+            "children": []
+          },
+          {
+            "name": "Transformación digital",
+            "children": []
+          },
+          {
+            "name": "IoT",
+            "children": [
+              {
+                "name": "Sensores",
+                "children": []
+              },
+              {
+                "name": "Datos operativos",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "Ciencia de datos",
+            "children": [
+              {
+                "name": "Modelos en producción",
+                "children": []
+              },
+              {
+                "name": "Automatización",
+                "children": []
+              },
+              {
+                "name": "MLOps",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Retos técnicos",
+        "color": "#f472b6",
+        "children": [
+          {
+            "name": "Pipelines de datos",
+            "children": []
+          },
+          {
+            "name": "Bases de datos",
+            "children": []
+          },
+          {
+            "name": "Data Lakes y Warehouses",
+            "children": []
+          },
+          {
+            "name": "Escalabilidad",
+            "children": []
+          },
+          {
+            "name": "Calidad y confiabilidad",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Elegir empresa",
+        "color": "#38bdf8",
+        "children": [
+          {
+            "name": "Requisitos técnicos",
+            "children": []
+          },
+          {
+            "name": "Cultura organizacional",
+            "children": []
+          },
+          {
+            "name": "Forma de trabajo",
+            "children": []
+          },
+          {
+            "name": "Brechas de conocimiento",
+            "children": []
+          },
+          {
+            "name": "Plan de aprendizaje",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}
